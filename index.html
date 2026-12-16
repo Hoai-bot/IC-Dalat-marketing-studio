@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IC Dalat Marketing Studio (Since 2013) — Trợ lý AI Sáng tạo Nội dung & Chiến dịch</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Free -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        };
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .fade-in { animation: fadeIn 0.22s ease-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-700 min-h-screen flex flex-col">
+
+    <!-- ================= TOP HEADER ================= -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <!-- Brand -->
+            <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-rose-500 via-indigo-600 to-emerald-500 text-white font-black text-sm flex items-center justify-center shadow-sm shrink-0">
+                    IC
+                </div>
+                <div class="min-w-0">
+                    <div class="flex items-center gap-1.5">
+                        <h1 class="font-extrabold text-slate-900 text-sm sm:text-base tracking-tight truncate">IC Dalat Marketing Studio</h1>
+                        <span class="hidden sm:inline-block px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">AI Agent • Since 2013</span>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-medium truncate">Tự động sáng tạo bài Facebook • TikTok/Reels • Zalo • FB Ads • Lịch 7 ngày</p>
+                </div>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="openSavedVaultModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors">
+                    <i class="fa-solid fa-box-archive text-amber-600"></i>
+                    <span class="hidden sm:inline">Kho bài đã lưu</span>
+                    <span id="vault-count-badge" class="px-1.5 py-0.5 rounded-md bg-white text-[10px] font-black text-slate-700">0</span>
+                </button>
+                <button type="button" onclick="saveCurrentCampaignToVault()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition-colors">
+                    <i class="fa-solid fa-floppy-disk"></i>
+                    <span class="hidden md:inline">Lưu bộ bài</span>
+                </button>
+                <button type="button" onclick="openLandingExportModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white shadow-sm transition-all">
+                    <i class="fa-solid fa-rocket text-amber-400"></i>
+                    <span class="hidden sm:inline">Xuất Trang Quảng cáo</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= MAIN WORKSPACE (2 COLUMNS) ================= -->
+    <main class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- =======================================================
+             LEFT COLUMN (5 COLS): THIẾT LẬP CHIẾN DỊCH & GÓC ĐÁNH
+             ======================================================= -->
+        <section class="lg:col-span-5 bg-white rounded-3xl border border-slate-200/80 shadow-sm p-5 sm:p-6 space-y-5">
+            <div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-rose-50 text-rose-700 border border-rose-200">
+                    <i class="fa-solid fa-bullhorn"></i> Bước 1: Thiết lập Chiến dịch Tuyển sinh
+                </span>
+                <h2 class="text-lg font-extrabold text-slate-900 mt-1.5">Đặt đề bài cho AI Marketing IC Dalat</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Mỗi lần bấm <strong>AI Sáng tạo bài mới</strong>, Gemini sẽ viết 1 góc tiếp cận mới hoàn toàn không trùng lặp!</p>
+            </div>
+
+            <!-- 1. Chọn Nhóm Chương trình mục tiêu (8 chương trình) -->
+            <div class="space-y-2">
+                <label class="block text-xs font-bold text-slate-700">1. Khóa học / Đối tượng cần quảng bá:</label>
+                <div id="mkt-program-grid" class="grid grid-cols-2 gap-2"></div>
+            </div>
+
+            <!-- 2. Form Chi tiết Chiến dịch -->
+            <form id="mkt-campaign-form" onsubmit="handleAiGenerateCampaign(event)" class="space-y-4 pt-2 border-t border-slate-100">
+                <!-- Chọn Cơ sở / Phạm vi & Giọng văn -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="mkt-branch" class="block text-xs font-bold text-slate-700 mb-1">Cơ sở / Phạm vi chạy</label>
+                        <select id="mkt-branch" onchange="syncQuickPreview()" class="w-full px-3 py-2 text-xs font-bold border border-slate-200 rounded-xl bg-white focus:outline-none focus:border-indigo-500">
+                            <option value="all">🌐 Cả 2 Cơ sở (D'ran, Thạnh Mỹ) &amp; Online</option>
+                            <option value="online">💻 Tập trung IC Dalat Online Toàn quốc</option>
+                            <option value="dran">🏫 Cơ sở D'ran (8A Lê Văn Sỹ)</option>
+                            <option value="thanhmy">🏫 Cơ sở Thạnh Mỹ (11 Chu Văn An)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="mkt-tone" class="block text-xs font-bold text-slate-700 mb-1">Phong cách / Giọng văn</label>
+                        <select id="mkt-tone" class="w-full px-3 py-2 text-xs font-bold border border-slate-200 rounded-xl bg-white focus:outline-none focus:border-indigo-500">
+                            <option value="warm">💙 Ấm áp, chân thành, tạo niềm tin Phụ huynh</option>
+                            <option value="story">📖 Kể chuyện thực tế (Storytelling học viên)</option>
+                            <option value="urgent">🔥 Khẩn cấp, chốt suất khai giảng / ưu đãi</option>
+                            <option value="expert">🎓 Chuyên gia sư phạm, phân tích sâu sắc</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Ưu đãi / Lịch khai giảng -->
+                <div>
+                    <label for="mkt-offer" class="block text-xs font-bold text-slate-700 mb-1">Ưu đãi / Lịch khai giảng / Thông điệp điểm nhấn *</label>
+                    <input type="text" id="mkt-offer" required class="w-full px-3.5 py-2 text-xs sm:text-sm border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 font-medium" value="Tặng Test trình độ AI miễn phí + 1 buổi Học thử 1-1 & Giảm 10% học phí khi đăng ký trong tuần này">
+                </div>
+
+                <!-- Ý tưởng bổ sung (tùy chọn) -->
+                <div>
+                    <label for="mkt-extra-note" class="block text-xs font-bold text-slate-700 mb-1">Bối cảnh đặc biệt (tùy chọn — VD: sắp thi học kỳ, nghỉ hè, Noel...)</label>
+                    <input type="text" id="mkt-extra-note" placeholder="VD: Khai giảng lớp mới đầu tháng, nhấn mạnh không khí lạnh Đà Lạt học Online rất tiện..." class="w-full px-3.5 py-2 text-xs border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500">
+                </div>
+
+                <!-- Chọn Vũ khí thật của IC Dalat muốn lồng ghép -->
+                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-2">
+                    <p class="text-[11px] font-extrabold text-slate-600 uppercase tracking-wider">Lồng ghép Điểm khác biệt thật của IC Dalat:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                            <input type="checkbox" id="usp-vtc" checked class="w-4 h-4 rounded text-indigo-600">
+                            <span>🎙️ Voice Time-Capsule (Ngày 1 vs 90)</span>
+                        </label>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                            <input type="checkbox" id="usp-hybrid" checked class="w-4 h-4 rounded text-indigo-600">
+                            <span>🌍 Song kiếm hợp bích (GV Việt + QT)</span>
+                        </label>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                            <input type="checkbox" id="usp-test" checked class="w-4 h-4 rounded text-indigo-600">
+                            <span>🤖 Test AI 2 phút + Học thử 9 Slide</span>
+                        </label>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+                            <input type="checkbox" id="usp-qa" class="w-4 h-4 rounded text-indigo-600">
+                            <span>❓ Góc Tự học &amp; Giải đáp Q&amp;A 15p/30p</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Link đích chiến dịch (UTM) -->
+                <div class="p-3 rounded-2xl bg-indigo-50/70 border border-indigo-200/80 flex items-center justify-between gap-2 text-xs">
+                    <div class="min-w-0">
+                        <p class="text-[10px] font-extrabold text-indigo-700 uppercase">Link đích gắn vào bài viết (UTM tự động):</p>
+                        <p id="mkt-utm-url" class="font-mono text-[11px] text-slate-700 truncate mt-0.5"></p>
+                    </div>
+                    <button type="button" onclick="copyUtmLink()" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-indigo-100 border border-indigo-200 text-indigo-700 font-bold text-[11px] shrink-0">
+                        Copy link
+                    </button>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                    <button type="submit" id="btn-ai-generate" class="py-3 px-4 rounded-2xl bg-gradient-to-r from-indigo-600 via-violet-600 to-rose-600 hover:from-indigo-700 hover:to-rose-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition-all active:scale-[0.99] flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>AI Sáng tạo bài mới</span>
+                    </button>
+                    <button type="button" id="btn-ai-calendar" onclick="handleAiGenerate7DayPlan()" class="py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-sm transition-all active:scale-[0.99] flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>AI Lập Lịch 7 ngày</span>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- =======================================================
+             RIGHT COLUMN (7 COLS): KẾT QUẢ ĐA KÊNH + XEM TRƯỚC FACEBOOK
+             ======================================================= -->
+        <section class="lg:col-span-7 bg-white rounded-3xl border border-slate-200/80 shadow-sm overflow-hidden flex flex-col">
+            <!-- Output Tabs -->
+            <div class="px-4 sm:px-6 py-3.5 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+                <div class="inline-flex bg-slate-800 p-1 rounded-2xl gap-1 flex-wrap">
+                    <button type="button" onclick="switchOutTab('facebook')" data-mtab="facebook" class="mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all">
+                        <i class="fa-brands fa-facebook mr-1"></i>Facebook
+                    </button>
+                    <button type="button" onclick="switchOutTab('tiktok')" data-mtab="tiktok" class="mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all">
+                        <i class="fa-brands fa-tiktok mr-1"></i>TikTok/Reels
+                    </button>
+                    <button type="button" onclick="switchOutTab('zalo')" data-mtab="zalo" class="mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all">
+                        <i class="fa-solid fa-comment-dots mr-1"></i>Tin nhắn Zalo
+                    </button>
+                    <button type="button" onclick="switchOutTab('ads')" data-mtab="ads" class="mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all">
+                        <i class="fa-solid fa-rectangle-ad mr-1"></i>FB Ads
+                    </button>
+                    <button type="button" onclick="switchOutTab('calendar')" data-mtab="calendar" class="mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all">
+                        <i class="fa-regular fa-calendar-check mr-1"></i>Lịch 7 ngày
+                    </button>
+                </div>
+
+                <span id="ai-status-badge" class="px-2.5 py-1 rounded-xl bg-white/10 text-emerald-300 text-[11px] font-bold">
+                    ✨ Sẵn sàng sáng tạo
+                </span>
+            </div>
+
+            <!-- AI Loading Banner -->
+            <div id="ai-loading-banner" class="hidden px-5 py-4 bg-indigo-50 border-b border-indigo-200 flex items-center gap-3">
+                <i class="fa-solid fa-circle-notch fa-spin text-indigo-600 text-lg"></i>
+                <div>
+                    <p class="text-xs sm:text-sm font-extrabold text-indigo-950">Trợ lý AI Gemini đang sáng tạo trọn bộ nội dung mới cho IC Dalat...</p>
+                    <p class="text-[11px] text-indigo-700">Đang tối ưu Hook thu hút, kịch bản quay ngắn, tin nhắn Zalo và mẫu Ads không trùng lặp.</p>
+                </div>
+            </div>
+
+            <!-- PANEL 1: FACEBOOK POST + LIVE CARD PREVIEW -->
+            <div id="mpanel-facebook" class="p-5 sm:p-6 space-y-5 fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Bài đăng Fanpage / Nhóm Phụ huynh</h3>
+                        <p class="text-[11px] text-slate-500">Bạn có thể chỉnh sửa trực tiếp trong khung rồi bấm Copy đăng ngay.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="toggleFbPreview()" id="btn-fb-preview" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold">
+                            <i class="fa-regular fa-eye mr-1"></i>Xem trước Facebook
+                        </button>
+                        <button type="button" onclick="copyTextarea('out-facebook', 'Đã copy bài đăng Facebook!')" class="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-sm">
+                            <i class="fa-regular fa-copy mr-1"></i>Copy bài FB
+                        </button>
+                    </div>
+                </div>
+
+                <textarea id="out-facebook" rows="13" oninput="renderFbMockCard()" class="w-full p-4 text-xs sm:text-sm border border-slate-200 rounded-2xl bg-slate-50 focus:bg-white focus:outline-none focus:border-indigo-500 leading-relaxed"></textarea>
+
+                <!-- Gợi ý ảnh / visual kèm theo bài đăng -->
+                <div class="p-3.5 rounded-2xl bg-amber-50/80 border border-amber-200 text-xs text-amber-950 flex items-start gap-2.5">
+                    <i class="fa-regular fa-image text-amber-600 text-base mt-0.5 shrink-0"></i>
+                    <div>
+                        <p class="font-extrabold">Gợi ý hình ảnh / Video đính kèm hút tương tác:</p>
+                        <p id="out-visual-idea" class="mt-0.5 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <!-- Realistic Facebook Card Preview (Toggleable) -->
+                <div id="fb-mock-preview" class="hidden border border-slate-200 rounded-2xl bg-white shadow-sm overflow-hidden">
+                    <div class="p-3.5 flex items-center gap-2.5 border-b border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-600 to-emerald-500 text-white font-black text-xs flex items-center justify-center">IC</div>
+                        <div>
+                            <p class="font-bold text-slate-900 text-xs">Hệ thống Anh ngữ IC Dalat <i class="fa-solid fa-circle-check text-sky-500 ml-0.5"></i></p>
+                            <p class="text-[10px] text-slate-400">Vừa xong • <i class="fa-solid fa-earth-americas"></i></p>
+                        </div>
+                    </div>
+                    <div id="fb-mock-body" class="p-4 text-xs text-slate-800 whitespace-pre-line leading-relaxed"></div>
+                    <div class="bg-gradient-to-r from-indigo-900 to-slate-900 text-white p-5 text-center space-y-1">
+                        <p class="text-[10px] uppercase tracking-widest text-amber-300 font-bold">IC Dalat Online (Since 2013)</p>
+                        <p id="fb-mock-banner-title" class="font-black text-base"></p>
+                        <p class="text-[11px] text-emerald-300">icdalat.edu.vn • D'ran &amp; Thạnh Mỹ</p>
+                    </div>
+                    <div class="px-4 py-2.5 border-t border-slate-100 flex items-center justify-around text-xs font-semibold text-slate-500">
+                        <span><i class="fa-regular fa-thumbs-up mr-1"></i>Thích</span>
+                        <span><i class="fa-regular fa-comment mr-1"></i>Bình luận</span>
+                        <span><i class="fa-solid fa-share mr-1"></i>Chia sẻ</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL 2: TIKTOK / FACEBOOK REELS SCRIPT -->
+            <div id="mpanel-tiktok" class="hidden p-5 sm:p-6 space-y-4 fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Kịch bản Video ngắn TikTok / Reels (30–45 giây)</h3>
+                        <p class="text-[11px] text-slate-500">Thiết kế sẵn cảnh quay điện thoại siêu đơn giản — Lễ tân hay Giáo viên đều tự quay được trong 5 phút!</p>
+                    </div>
+                    <button type="button" onclick="copyTextarea('out-tiktok', 'Đã copy kịch bản TikTok / Reels!')" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold">
+                        <i class="fa-regular fa-copy mr-1"></i>Copy kịch bản
+                    </button>
+                </div>
+                <textarea id="out-tiktok" rows="15" class="w-full p-4 text-xs sm:text-sm border border-slate-200 rounded-2xl bg-slate-50 focus:bg-white focus:outline-none focus:border-indigo-500 leading-relaxed font-mono"></textarea>
+            </div>
+
+            <!-- PANEL 3: ZALO OA / CHỐT SALE PHỤ HUYNH -->
+            <div id="mpanel-zalo" class="hidden p-5 sm:p-6 space-y-4 fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Mẫu Tin nhắn Zalo Chăm sóc &amp; Mời học thử</h3>
+                        <p class="text-[11px] text-slate-500">Dùng để nhắn tin 1-1 hoặc gửi vào các nhóm Phụ huynh D'ran / Thạnh Mỹ / Online.</p>
+                    </div>
+                    <button type="button" onclick="copyTextarea('out-zalo', 'Đã copy tin nhắn Zalo!')" class="px-3.5 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold">
+                        <i class="fa-regular fa-copy mr-1"></i>Copy gửi Zalo
+                    </button>
+                </div>
+                <textarea id="out-zalo" rows="12" class="w-full p-4 text-xs sm:text-sm border border-slate-200 rounded-2xl bg-sky-50/40 focus:bg-white focus:outline-none focus:border-sky-500 leading-relaxed"></textarea>
+            </div>
+
+            <!-- PANEL 4: FACEBOOK ADS COPY -->
+            <div id="mpanel-ads" class="hidden p-5 sm:p-6 space-y-4 fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">Bộ Mẫu Chạy Quảng cáo Facebook Ads (Tối ưu Ra SĐT)</h3>
+                        <p class="text-[11px] text-slate-500">Gồm Tiêu đề (Headline), Nội dung chính (Primary Text) và Gợi ý Target khu vực.</p>
+                    </div>
+                    <button type="button" onclick="copyTextarea('out-ads', 'Đã copy mẫu Facebook Ads!')" class="px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold">
+                        <i class="fa-regular fa-copy mr-1"></i>Copy mẫu Ads
+                    </button>
+                </div>
+                <textarea id="out-ads" rows="13" class="w-full p-4 text-xs sm:text-sm border border-slate-200 rounded-2xl bg-slate-50 focus:bg-white focus:outline-none focus:border-indigo-500 leading-relaxed"></textarea>
+            </div>
+
+            <!-- PANEL 5: 7-DAY CONTENT CALENDAR -->
+            <div id="mpanel-calendar" class="hidden p-5 sm:p-6 space-y-4 fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-extrabold text-slate-900 text-sm sm:text-base">📅 Kế hoạch Đăng bài Tự động 7 Ngày</h3>
+                        <p class="text-[11px] text-slate-500">Bấm nút <strong>"Viết bài ngày này"</strong> trên bất kỳ ngày nào để AI viết trọn vẹn bài đăng cho ngày đó!</p>
+                    </div>
+                    <button type="button" onclick="handleAiGenerate7DayPlan()" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold">
+                        <i class="fa-solid fa-rotate mr-1"></i>AI Đổi lịch 7 ngày mới
+                    </button>
+                </div>
+                <div id="calendar-7day-list" class="space-y-2.5"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= MODAL 1: KHO BÀI MARKETING ĐÃ LƯU ================= -->
+    <div id="modal-vault" onclick="handleBackdrop(event, 'modal-vault')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl shadow-2xl w-full max-w-xl max-h-[86vh] flex flex-col overflow-hidden fade-in">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <div>
+                    <h3 class="font-extrabold text-slate-900 text-base">📂 Kho Chiến dịch Marketing đã lưu</h3>
+                    <p class="text-[11px] text-slate-500">Lưu an toàn trên trình duyệt — tiện mở lại để đăng Facebook / Zalo</p>
+                </div>
+                <button type="button" onclick="closeModal('modal-vault')" class="text-slate-400 hover:text-slate-600 p-1"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <div id="vault-list-body" class="p-5 overflow-y-auto space-y-2.5"></div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL 2: XUẤT TRANG QUẢNG CÁO CHIẾN DỊCH (LANDING PAGE MINI) ================= -->
+    <div id="modal-landing-export" onclick="handleBackdrop(event, 'modal-landing-export')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl shadow-2xl w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden fade-in">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+                <div>
+                    <h3 class="font-extrabold text-slate-900 text-base">🚀 Xuất Trang Quảng cáo Chiến dịch (Mini Landing Page)</h3>
+                    <p class="text-[11px] text-slate-500">Tạo 1 file HTML gọn nhẹ tập trung đúng ưu đãi hiện tại — Đổ SĐT đăng ký thẳng về Supabase CRM IC Dalat!</p>
+                </div>
+                <button type="button" onclick="closeModal('modal-landing-export')" class="text-slate-400 hover:text-slate-600 p-1"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-4">
+                <div class="p-4 rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white space-y-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[10px] font-black uppercase">Xem trước Banner Chiến dịch</span>
+                    <h4 id="lp-preview-title" class="text-lg font-black"></h4>
+                    <p id="lp-preview-offer" class="text-xs text-emerald-300 font-semibold"></p>
+                    <p class="text-[11px] text-slate-300">Tích hợp sẵn Form đăng ký nối trực tiếp RPC <code>ic_submit_placement_lead</code> về IC Dalat CMS.</p>
+                </div>
+                <div class="flex flex-wrap justify-end gap-2">
+                    <button type="button" onclick="closeModal('modal-landing-export')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Đóng</button>
+                    <button type="button" onclick="downloadCampaignLandingHtml()" class="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm">
+                        <i class="fa-solid fa-download mr-1.5"></i>Tải file Landing Page (.html)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-[90] flex flex-col gap-2 max-w-sm"></div>
+
+    <!-- ================= JAVASCRIPT ENGINE (GEMINI AI + INSTANT TEMPLATES) ================= -->
+    <script>
+        // =========================================================================
+        // 1. CẤU HÌNH THƯƠNG HIỆU IC DALAT & 8 NHÓM CHƯƠNG TRÌNH
+        // =========================================================================
+        const VAULT_STORAGE_KEY = 'ic_dalat_marketing_vault_v1';
+        const GEMINI_API_KEY = ''; // Để trống — hệ thống tự cung cấp khi chạy
+
+        const BRANCH_INFO = {
+            all: "🏫 CS1 D'ran: 8A Lê Văn Sỹ, TT. D'ran (0263 3628 629)\n🏫 CS2 Thạnh Mỹ: 11 Chu Văn An, TT. Thạnh Mỹ (0263 3628 789)\n🌐 Học Online 1-1 & Nhóm nhỏ toàn quốc: https://icdalat.edu.vn",
+            online: "🌐 Nền tảng IC Dalat Online: https://icdalat.edu.vn\n📞 Hotline tư vấn Zalo: 0263 3628 629 / 0263 3628 789",
+            dran: "🏫 Anh ngữ IC Dalat — Cơ sở D'ran: 8A Lê Văn Sỹ, TT. D'ran\n📞 Hotline/Zalo: 0263 3628 629",
+            thanhmy: "🏫 Anh ngữ IC Dalat — Cơ sở Thạnh Mỹ: 11 Chu Văn An, TT. Thạnh Mỹ\n📞 Hotline/Zalo: 0263 3628 789"
+        };
+
+        const MKT_PROGRAMS = {
+            preschool: {
+                id: 'preschool',
+                label: '🧸 Mầm non (4–6t)',
+                short: 'Phonics & TPR • Không ép viết',
+                audience: 'Phụ huynh có con 4–6 tuổi tại Đơn Dương, Đà Lạt & toàn quốc',
+                painPoint: 'Bé ngại nói, sợ học chữ sớm, hay mất tập trung khi học tiếng Anh.',
+                utmParam: 'mam-non-4-6t',
+                defaultOffer: 'Tặng bài Test AI Nghe & Chọn hình miễn phí + 1 buổi Học thử "Chiếc hộp kỳ diệu" (40 phút)',
+                visualIdea: 'Quay 1 clip ngắn 15s bé 5 tuổi chạm màn hình đọc "Dog - Cat - Apple" cười thích thú + ghép ảnh Hũ Sao 10/10 ⭐.'
+            },
+            kids: {
+                id: 'kids',
+                label: '🎒 Tiểu học (7–11t)',
+                short: 'Cambridge Starters / Movers',
+                audience: 'Phụ huynh học sinh Tiểu học (lớp 1–5)',
+                painPoint: 'Con học tiếng Anh nhiều năm nhưng chỉ chép từ, không dám mở miệng nói với người nước ngoài.',
+                utmParam: 'tieu-hoc-cambridge',
+                defaultOffer: 'Tặng 1 buổi Học thử "Đại sứ nhí Đà Lạt" (9 Slide tương tác) + Bản thu âm Voice Time-Capsule Ngày 1',
+                visualIdea: 'Video đối chiếu âm thanh Voice Time-Capsule (Ngày 1 còn ngập ngừng vs Ngày 90 nói trôi chảy) — cực kỳ hút phụ huynh chia sẻ!'
+            },
+            school: {
+                id: 'school',
+                label: '🏫 Hỗ trợ SGK Trường',
+                short: 'Điểm 9–10 & Ôn thi vào 10',
+                audience: 'Phụ huynh & học sinh cấp 2, cấp 3 (Global Success / Friends Plus)',
+                painPoint: 'Sợ mất điểm oan bẫy ngữ pháp (When/While, Wish, Câu bị động) trong bài kiểm tra 15p, giữa kỳ & thi vào 10.',
+                utmParam: 'ho-tro-sgk-thi-vao-10',
+                defaultOffer: 'Tặng bộ Checklist Săn bẫy Ngữ pháp SGK + 1 buổi Giải đáp thắc mắc Q&A 15 phút miễn phí cùng GV',
+                visualIdea: 'Ảnh Infographic 3 lỗi sai ngữ pháp học sinh lớp 9 hay mất điểm nhất + màn hình bài tập điền từ tương tác.'
+            },
+            teens: {
+                id: 'teens',
+                label: '🚀 Teens & Debate',
+                short: 'KET / PET & Tranh biện 60s',
+                audience: 'Học sinh 12–17 tuổi và phụ huynh định hướng hội nhập',
+                painPoint: 'Học ngữ pháp khô khan, thiếu môi trường phản biện và tư duy bằng tiếng Anh.',
+                utmParam: 'teens-debate',
+                defaultOffer: 'Tặng suất tham gia buổi Tranh biện 60 giây cùng Giáo viên Bản ngữ & Tài khoản đấu trường VipeSpeak-Arena',
+                visualIdea: 'Clip màn hình đồng hồ đếm ngược 60s học sinh tranh biện chủ đề AI bằng tiếng Anh cực ngầu.'
+            },
+            ielts: {
+                id: 'ielts',
+                label: '🎓 Luyện thi IELTS',
+                short: 'Band 5.5 – 7.5+ • Speaking 1-1',
+                audience: 'Học sinh THPT, sinh viên cần IELTS xét tuyển đại học / du học',
+                painPoint: 'Kẹt ở Band 5.0–5.5 vì lặp từ vựng cơ bản và không có giáo viên sửa lỗi Speaking/Writing sát sao.',
+                utmParam: 'luyen-thi-ielts',
+                defaultOffer: 'Tặng bài Test đầu vào 4 kỹ năng + 1 buổi sửa IELTS Speaking Part 2 (2 phút) kèm Collocations Band 7+',
+                visualIdea: 'Ảnh so sánh 1 câu Band 5.5 ("Da Lat is very beautiful") nâng cấp lên Band 7.5 ("breathtaking scenery & tranquil atmosphere").'
+            },
+            toeic: {
+                id: 'toeic',
+                label: '📊 Luyện thi TOEIC',
+                short: '450 – 850+ • Ra trường & Đi làm',
+                audience: 'Sinh viên cần chuẩn đầu ra & người đi làm',
+                painPoint: 'Làm bài Part 5–7 không kịp giờ, hay dính bẫy từ đồng âm / Paraphrasing.',
+                utmParam: 'luyen-thi-toeic',
+                defaultOffer: 'Tặng Bộ mẹo quét từ loại Part 5 trong 15 giây + 1 buổi học thử giải đề thực chiến',
+                visualIdea: 'Carousel 4 ảnh: "3 cái bẫy TOEIC Part 5 khiến 80% thí sinh mất điểm oan — Bạn có nhận ra không?"'
+            },
+            adults: {
+                id: 'adults',
+                label: '💼 Adults & Du lịch',
+                short: 'Công sở • Khách sạn Đà Lạt',
+                audience: 'Người đi làm, chủ homestay, nhân sự du lịch – F&B tại Đà Lạt & toàn quốc',
+                painPoint: 'Bận rộn không có thời gian đến lớp, gặp khách Tây bị "đứng hình" không biết mở lời.',
+                utmParam: 'adults-giao-tiep-du-lich',
+                defaultOffer: 'Tặng 1 buổi Roleplay 1-1 đón tiếp khách quốc tế + Tài khoản tự học Micro-learning 15p/ngày',
+                visualIdea: 'Clip ngắn tình huống đón tiếp khách Tây tại quán cà phê/homestay Đà Lạt + 3 câu giao tiếp lịch sự cực dễ nhớ.'
+            },
+            selfstudy: {
+                id: 'selfstudy',
+                label: '📚 Tự học & Q&A 15p',
+                short: 'Tự học có định hướng + Hỏi GV',
+                audience: 'Học viên muốn tự học tiết kiệm chi phí nhưng sợ gặp chỗ khó không ai giải đáp',
+                painPoint: 'Tự học qua YouTube hay App rất dễ bỏ cuộc giữa chừng vì không biết mình sai ở đâu.',
+                utmParam: 'tu-hoc-qa-clinic',
+                defaultOffer: 'Mở miễn phí Gói Khởi động 3 bài Starter Kit + Tặng 1 lượt đặt lịch Giải đáp 1-1 (15 phút) với GV IC Dalat',
+                visualIdea: 'Ảnh chụp màn hình Góc Tự học tương tác kèm nút vàng "❓ Chỗ này khó hiểu — Hỏi GV ngay (15p/30p)".'
+            }
+        };
+
+        // =========================================================================
+        // 2. TRẠNG THÁI ỨNG DỤNG
+        // =========================================================================
+        let activeProgramId = 'kids';
+        let activeOutTab = 'facebook';
+        let currentCalendar = [];
+        let fbPreviewVisible = false;
+
+        // =========================================================================
+        // 3. TIỆN ÍCH AN TOÀN (ANTI-XSS, CLIPBOARD, TOAST, EXPONENTIAL BACKOFF)
+        // =========================================================================
+        function escapeHTML(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function showToast(msg, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            const colors = {
+                success: 'bg-slate-900 text-white border-l-4 border-emerald-500',
+                error: 'bg-slate-900 text-white border-l-4 border-rose-500',
+                info: 'bg-slate-900 text-white border-l-4 border-indigo-500'
+            };
+            const icons = {
+                success: 'fa-circle-check text-emerald-400',
+                error: 'fa-circle-exclamation text-rose-400',
+                info: 'fa-circle-info text-indigo-400'
+            };
+            toast.className = `${colors[type] || colors.success} px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-xs sm:text-sm font-medium fade-in`;
+            toast.innerHTML = `<i class="fa-solid ${icons[type] || icons.success}"></i><span>${escapeHTML(msg)}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.3s';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        function copyTextSafe(text, successMsg) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+            showToast(successMsg);
+        }
+
+        function copyTextarea(id, msg) {
+            const el = document.getElementById(id);
+            if (!el || !el.value.trim()) {
+                showToast('Chưa có nội dung để copy.', 'info');
+                return;
+            }
+            copyTextSafe(el.value, msg);
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+        }
+
+        function handleBackdrop(e, id) {
+            if (e.target && e.target.id === id) closeModal(id);
+        }
+
+        // Gọi Gemini API chuẩn với Exponential Backoff (1s, 2s, 4s)
+        async function callGeminiStructured(systemPrompt, userPrompt, responseSchema) {
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${GEMINI_API_KEY}`;
+            const payload = {
+                contents: [{ parts: [{ text: userPrompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                generationConfig: {
+                    responseMimeType: 'application/json',
+                    responseSchema
+                }
+            };
+
+            const delays = [1000, 2000, 4000];
+            for (let attempt = 0; attempt <= delays.length; attempt++) {
+                try {
+                    const res = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!res.ok) {
+                        if (attempt < delays.length) {
+                            await new Promise(r => setTimeout(r, delays[attempt]));
+                            continue;
+                        }
+                        throw new Error(`HTTP ${res.status}`);
+                    }
+                    const json = await res.json();
+                    const rawText = json?.candidates?.[0]?.content?.parts?.[0]?.text;
+                    if (!rawText) throw new Error('Empty AI response');
+                    return JSON.parse(rawText);
+                } catch (err) {
+                    if (attempt < delays.length) {
+                        await new Promise(r => setTimeout(r, delays[attempt]));
+                        continue;
+                    }
+                    throw err;
+                }
+            }
+        }
+
+        // =========================================================================
+        // 4. CHỌN CHƯƠNG TRÌNH & TẠO LINK UTM
+        // =========================================================================
+        function renderProgramGrid() {
+            const grid = document.getElementById('mkt-program-grid');
+            if (!grid) return;
+            grid.innerHTML = Object.values(MKT_PROGRAMS).map(p => {
+                const active = p.id === activeProgramId;
+                return `
+                    <button type="button" onclick="selectMktProgram('${p.id}')" class="text-left px-3 py-2.5 rounded-2xl border text-xs font-bold transition-all ${active ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-indigo-50'}">
+                        <div class="truncate">${escapeHTML(p.label)}</div>
+                        <div class="text-[10px] font-medium opacity-80 truncate mt-0.5">${escapeHTML(p.short)}</div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function getCampaignUtmUrl() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const br = document.getElementById('mkt-branch')?.value || 'all';
+            return `https://icdalat.edu.vn/?utm_source=facebook&utm_campaign=${prog.utmParam}&branch=${br}`;
+        }
+
+        function getSelectedUsps() {
+            const list = [];
+            if (document.getElementById('usp-vtc')?.checked) list.push('Voice Time-Capsule (lưu giọng nói Ngày 1 vs Ngày 90 để phụ huynh nghe rõ sự tiến bộ)');
+            if (document.getElementById('usp-hybrid')?.checked) list.push('Mô hình Song kiếm hợp bích (GV Việt Nam xây nền + GV Quốc tế Philippines/Anh/Mỹ luyện phản xạ)');
+            if (document.getElementById('usp-test')?.checked) list.push('Test trình độ AI miễn phí 2 phút (có bản Nghe & Chọn hình riêng cho bé 4–6t) + Học thử 9 Slide tương tác');
+            if (document.getElementById('usp-qa')?.checked) list.push('Góc Tự học từ Kho chuẩn & Đặt lịch Giải đáp thắc mắc 1-1 (15p/30p) cùng giáo viên');
+            return list;
+        }
+
+        function selectMktProgram(progId) {
+            const prog = MKT_PROGRAMS[progId];
+            if (!prog) return;
+            activeProgramId = progId;
+            renderProgramGrid();
+            document.getElementById('mkt-offer').value = prog.defaultOffer;
+            syncQuickPreview();
+            fillInstantTemplateContent();
+            fillDefault7DayCalendar();
+        }
+
+        function syncQuickPreview() {
+            const utmEl = document.getElementById('mkt-utm-url');
+            if (utmEl) utmEl.textContent = getCampaignUtmUrl();
+        }
+
+        function copyUtmLink() {
+            copyTextSafe(getCampaignUtmUrl(), 'Đã copy link chiến dịch UTM!');
+        }
+
+        // =========================================================================
+        // 5. BỘ SINH NỘI DUNG TỨC THÌ (OFFLINE FALLBACK & KHỞI TẠO BAN ĐẦU)
+        // =========================================================================
+        function fillInstantTemplateContent() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const brKey = document.getElementById('mkt-branch')?.value || 'all';
+            const offer = document.getElementById('mkt-offer')?.value.trim() || prog.defaultOffer;
+            const branchFooter = BRANCH_INFO[brKey] || BRANCH_INFO.all;
+            const utm = getCampaignUtmUrl();
+            const usps = getSelectedUsps();
+
+            const fbPost = [
+                `🌟 [${prog.label.toUpperCase()}] ${prog.painPoint}`,
+                ``,
+                `Hơn 13 năm đồng hành cùng học viên từ năm 2013, Anh ngữ IC Dalat hiểu rằng: Học tiếng Anh muốn giỏi thật thì KHÔNG THỂ chỉ ngồi chép từ vựng một chiều!`,
+                ``,
+                `Tại hệ thống IC Dalat (Trực tiếp & Online toàn cầu), học viên được trải nghiệm phương pháp chuẩn 4E độc quyền:`,
+                ...usps.map(u => `✅ ${u}`),
+                `✅ Cam kết thời lượng học viên trực tiếp nói tiếng Anh >60% mỗi buổi học!`,
+                ``,
+                `🎁 ĐẶC QUYỀN TUẦN NÀY: ${offer}.`,
+                ``,
+                `👉 Bấm làm bài Test AI miễn phí trong 2 phút hoặc nhắn tin ngay cho cô tư vấn giữ suất:`,
+                `🔗 ${utm}`,
+                ``,
+                branchFooter,
+                `#ICDalat #ICDalatSince2013 #TiengAnhDonDuong #TiengAnhDaLat #HocTiengAnhOnline`
+            ].join('\n');
+
+            const tiktokScript = [
+                `🎬 KỊCH BẢN VIDEO NGẮN (35 GIÂY) — ${prog.label}`,
+                `------------------------------------------------`,
+                `[00s - 05s | HOOK GÂY CHÚ Ý]`,
+                `• Hình ảnh: Quay cận cảnh GV hoặc học viên mỉm cười, chèn chữ to giữa màn hình.`,
+                `• Lời thoại: "${prog.painPoint} Đừng lo, xem cách IC Dalat giúp bạn thay đổi chỉ sau 1 buổi học thử nhé!"`,
+                ``,
+                `[05s - 20s | TRÌNH DIỄN ĐIỂM KHÁC BIỆT THẬT]`,
+                `• Hình ảnh: Quay màn hình Phòng học Live tương tác (Chạm hình phát âm / Đồng hồ 60s / Hũ Sao ⭐) hoặc bật đoạn Voice Time-Capsule Ngày 1 vs Ngày 90.`,
+                `• Lời thoại: "Tại IC Dalat từ năm 2013, mỗi buổi học học viên được nói hơn 60% thời gian, kết hợp GV Việt Nam xây nền và GV Quốc tế luyện phản xạ!"`,
+                ``,
+                `[20s - 35s | KÊU GỌI HÀNH ĐỘNG (CTA)]`,
+                `• Hình ảnh: Chỉ tay xuống phần bình luận / Bio gắn link icdalat.edu.vn.`,
+                `• Lời thoại: "Tuần này trung tâm đang có ưu đãi: ${offer}. Bấm ngay link ở trang cá nhân hoặc nhắn tin 'TEST' để nhận suất miễn phí ngay hôm nay nhé!"`
+            ].join('\n');
+
+            const zaloMsg = [
+                `Chào Anh/Chị ạ! 💙 Em là tư vấn viên của Hệ thống Anh ngữ IC Dalat (Since 2013).`,
+                ``,
+                `Hiện tại trung tâm đang mở lịch trải nghiệm miễn phí cho nhóm ${prog.label} với ưu đãi đặc biệt tuần này:`,
+                `🎁 ${offer}`,
+                ``,
+                `Điểm đặc biệt tại IC Dalat là học viên được cam kết nói >60% buổi học, có bản thu âm Voice Time-Capsule đối chiếu tiến bộ và báo cáo chi tiết gửi Zalo sau mỗi buổi ạ.`,
+                ``,
+                `Anh/Chị có thể bấm vào link này để làm bài Test AI 2 phút miễn phí cho bé/bản thân trước nhé:`,
+                `👉 ${utm}`,
+                ``,
+                `Nếu Anh/Chị muốn em xếp lịch học thử trực tiếp tại cơ sở D'ran / Thạnh Mỹ hoặc Online 1-1 khung giờ tối nay, nhắn lại em giữ suất ngay ạ! 🌸`
+            ].join('\n');
+
+            const adsCopy = [
+                `📌 TIÊU ĐỀ QUẢNG CÁO (HEADLINE):`,
+                `${prog.label} IC Dalat (Since 2013) — Học Thử Miễn Phí & Test AI 2 Phút!`,
+                ``,
+                `📝 NỘI DUNG CHÍNH (PRIMARY TEXT):`,
+                `❌ ${prog.painPoint}`,
+                `✅ Thay đổi hoàn toàn với phương pháp 4E tại Anh ngữ IC Dalat: Học viên nói >60% buổi học, kết hợp GV Việt Nam & Quốc tế.`,
+                `🎁 ${offer}`,
+                `👇 Nhấn nút "Tìm hiểu thêm" hoặc "Gửi tin nhắn" để nhận suất trải nghiệm ngay!`,
+                ``,
+                `🎯 GỢI Ý TARGET FACEBOOK ADS:`,
+                `• Vị trí: Huyện Đơn Dương (TT. D'ran, TT. Thạnh Mỹ), TP. Đà Lạt (bán kính 15km) hoặc Toàn quốc (nếu chạy lớp Online).`,
+                `• Đối tượng: ${prog.audience}.`,
+                `• Nút kêu gọi hành động (CTA Button): Gửi tin nhắn / Đăng ký ngay.`
+            ].join('\n');
+
+            document.getElementById('out-facebook').value = fbPost;
+            document.getElementById('out-tiktok').value = tiktokScript;
+            document.getElementById('out-zalo').value = zaloMsg;
+            document.getElementById('out-ads').value = adsCopy;
+            document.getElementById('out-visual-idea').textContent = prog.visualIdea;
+            renderFbMockCard();
+        }
+
+        function fillDefault7DayCalendar() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            currentCalendar = [
+                { day: 'Thứ 2', channel: 'Facebook', angle: 'Nỗi đau & Giải pháp', idea: `Chỉ ra nỗi đau: "${prog.painPoint}" và giới thiệu giải pháp 4E của IC Dalat.` },
+                { day: 'Thứ 3', channel: 'TikTok / Reels', angle: 'Hậu trường lớp học thật', idea: 'Clip 30s quay khoảnh khắc học viên tương tác vui nhộn, chạm hình nghe phát âm & nhận Sao ⭐.' },
+                { day: 'Thứ 4', channel: 'Zalo / Fanpage', angle: 'Quà tặng Giá trị (Lead Magnet)', idea: `Mời làm bài Test AI 2 phút miễn phí tại icdalat.edu.vn cho nhóm ${prog.label}.` },
+                { day: 'Thứ 5', channel: 'Facebook', angle: 'Bằng chứng Xã hội (Voice Time-Capsule)', idea: 'Chia sẻ câu chuyện tiến bộ Ngày 1 vs Ngày 90 + ảnh Báo cáo Zalo song ngữ gửi phụ huynh.' },
+                { day: 'Thứ 6', channel: 'TikTok / Reels', angle: 'Mẹo học nhanh 1 phút', idea: 'GV IC Dalat hướng dẫn sửa 1 lỗi phát âm / ngữ pháp kinh điển của người Việt.' },
+                { day: 'Thứ 7', channel: 'Facebook + Zalo', angle: 'Giới thiệu Đội ngũ GV Toàn cầu', idea: 'Giới thiệu mô hình Song kiếm hợp bích (GV Việt Nam IC Dalat + GV Quốc tế Philippines/UK/US).' },
+                { day: 'Chủ nhật', channel: 'FB Ads + Fanpage', angle: 'Chốt ưu đãi cuối tuần', idea: `Nhắc hạn cuối nhận ưu đãi tuần này: ${document.getElementById('mkt-offer')?.value || prog.defaultOffer}.` }
+            ];
+            render7DayCalendarList();
+        }
+
+        // =========================================================================
+        // 6. GỌI GEMINI AI TẠO BÀI MỚI LIÊN TỤC KHÔNG TRÙNG LẶP
+        // =========================================================================
+        const IC_SYSTEM_INSTRUCTION = `Bạn là Giám đốc Marketing Giáo dục cấp cao của Hệ thống Anh ngữ IC Dalat (thành lập từ năm 2013).
+Thông tin thương hiệu chính xác:
+- Tên: Hệ thống Anh ngữ IC Dalat (Since 2013) — Website: https://icdalat.edu.vn
+- Cơ sở 1: 8A Lê Văn Sỹ, TT. D'ran (Hotline: 0263 3628 629)
+- Cơ sở 2: 11 Chu Văn An, TT. Thạnh Mỹ (Hotline: 0263 3628 789)
+- Hệ sinh thái: IC Dalat Online (Học Live 1-1 & nhóm nhỏ), VipeSpeak-Academy, VipeSpeak-Arena (đấu trường XP), Góc Tự học & Đặt lịch Giải đáp Q&A 15p/30p.
+- Điểm khác biệt thật (USP): Mô hình Song kiếm hợp bích (GV Việt Nam xây nền + GV Quốc tế Philippines/Anh/Mỹ/Úc luyện phản xạ), Voice Time-Capsule (lưu giọng nói Ngày 1 vs Ngày 90), Test AI 2 phút (có bản Nghe & Chọn hình riêng cho bé 4-6 tuổi), Cam kết học viên nói >60% buổi học, Báo cáo Zalo song ngữ.
+Quy tắc viết bài:
+- Viết bằng tiếng Việt tự nhiên, sắc sảo, giàu cảm xúc, tuyệt đối không sáo rỗng, không lặp cấu trúc cũ.
+- Trình bày thoáng mắt, có emoji tinh tế, có Hook mở đầu cực hút ở 2 dòng đầu tiên.`;
+
+        function setAiLoading(isLoading, statusLabel) {
+            const banner = document.getElementById('ai-loading-banner');
+            const badge = document.getElementById('ai-status-badge');
+            const btn1 = document.getElementById('btn-ai-generate');
+            const btn2 = document.getElementById('btn-ai-calendar');
+            if (banner) banner.classList.toggle('hidden', !isLoading);
+            if (badge && statusLabel) badge.textContent = statusLabel;
+            if (btn1) btn1.disabled = isLoading;
+            if (btn2) btn2.disabled = isLoading;
+        }
+
+        async function handleAiGenerateCampaign(e, customAnglePrompt = '') {
+            if (e) e.preventDefault();
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const brKey = document.getElementById('mkt-branch').value;
+            const toneEl = document.getElementById('mkt-tone');
+            const toneText = toneEl.options[toneEl.selectedIndex].text;
+            const offer = document.getElementById('mkt-offer').value.trim() || prog.defaultOffer;
+            const extraNote = document.getElementById('mkt-extra-note').value.trim();
+            const usps = getSelectedUsps();
+            const utm = getCampaignUtmUrl();
+            const branchFooter = BRANCH_INFO[brKey] || BRANCH_INFO.all;
+
+            const userPrompt = `Hãy sáng tạo MỘT BỘ NỘI DUNG MARKETING HOÀN TOÀN MỚI (mã phiên ngẫu nhiên #${Math.floor(Math.random() * 9000 + 1000)}) cho chiến dịch:
+- Chương trình: ${prog.label} (${prog.short})
+- Đối tượng mục tiêu: ${prog.audience}
+- Nỗi đau chính: ${prog.painPoint}
+- Giọng văn yêu cầu: ${toneText}
+- Ưu đãi / Thông điệp điểm nhấn: ${offer}
+- Điểm khác biệt cần lồng ghép: ${usps.join('; ') || 'Phương pháp 4E chuẩn IC Dalat'}
+- Bối cảnh / Góc khai thác riêng: ${customAnglePrompt || extraNote || 'Tự chọn 1 góc tiếp cận thật mới mẻ, chạm đúng tâm lý phụ huynh/học viên'}
+- Thông tin liên hệ cuối bài:
+${branchFooter}
+- Link kêu gọi hành động (CTA): ${utm}
+
+Trả về JSON gồm 5 trường: facebookPost (bài Facebook đầy đủ + hashtag), tiktokScript (kịch bản 35-45s chia rõ mốc giây [00s-05s]...), zaloMessage (tin nhắn Zalo chốt học thử thân thiện), fbAdsCopy (gồm Headline, Primary Text, Gợi ý Target), và visualIdea (gợi ý hình ảnh/video đính kèm 2 câu ngắn).`;
+
+            const schema = {
+                type: 'OBJECT',
+                properties: {
+                    facebookPost: { type: 'STRING' },
+                    tiktokScript: { type: 'STRING' },
+                    zaloMessage: { type: 'STRING' },
+                    fbAdsCopy: { type: 'STRING' },
+                    visualIdea: { type: 'STRING' }
+                },
+                required: ['facebookPost', 'tiktokScript', 'zaloMessage', 'fbAdsCopy', 'visualIdea']
+            };
+
+            setAiLoading(true, '⏳ Gemini AI đang viết bài mới...');
+            try {
+                const data = await callGeminiStructured(IC_SYSTEM_INSTRUCTION, userPrompt, schema);
+                document.getElementById('out-facebook').value = data.facebookPost || '';
+                document.getElementById('out-tiktok').value = data.tiktokScript || '';
+                document.getElementById('out-zalo').value = data.zaloMessage || '';
+                document.getElementById('out-ads').value = data.fbAdsCopy || '';
+                document.getElementById('out-visual-idea').textContent = data.visualIdea || prog.visualIdea;
+                renderFbMockCard();
+                setAiLoading(false, '✨ AI vừa sáng tạo bài mới!');
+                showToast('Gemini AI đã viết xong trọn bộ 4 kênh mới hoàn toàn! 🎉');
+            } catch (err) {
+                // Nếu chạy offline ngoài môi trường có API Key -> tự sinh biến thể thông minh không gián đoạn
+                fillInstantTemplateContent();
+                setAiLoading(false, '⚡ Chế độ mẫu chuẩn IC Dalat');
+                showToast('Đã tạo bộ bài mẫu chuẩn IC Dalat! (Kết nối Gemini API đang tạm nghỉ hoặc thiếu mạng)', 'info');
+            }
+        }
+
+        async function handleAiGenerate7DayPlan() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const offer = document.getElementById('mkt-offer').value.trim() || prog.defaultOffer;
+            switchOutTab('calendar');
+
+            const userPrompt = `Hãy lập Lịch đăng bài Marketing 7 ngày (Thứ 2 đến Chủ nhật) hoàn toàn mới cho Anh ngữ IC Dalat về chương trình "${prog.label}", ưu đãi "${offer}".
+Đảm bảo đa dạng kênh (Facebook, TikTok/Reels, Zalo) và đa dạng góc đánh (nỗi đau, câu chuyện học viên, mẹo học, giới thiệu GV, Voice Time-Capsule, chốt ưu đãi).`;
+
+            const schema = {
+                type: 'ARRAY',
+                items: {
+                    type: 'OBJECT',
+                    properties: {
+                        day: { type: 'STRING' },
+                        channel: { type: 'STRING' },
+                        angle: { type: 'STRING' },
+                        idea: { type: 'STRING' }
+                    },
+                    required: ['day', 'channel', 'angle', 'idea']
+                }
+            };
+
+            setAiLoading(true, '⏳ AI đang lập Lịch 7 ngày...');
+            try {
+                const list = await callGeminiStructured(IC_SYSTEM_INSTRUCTION, userPrompt, schema);
+                if (Array.isArray(list) && list.length) {
+                    currentCalendar = list.slice(0, 7);
+                    render7DayCalendarList();
+                    setAiLoading(false, '📅 Đã lập xong Lịch 7 ngày!');
+                    showToast('Gemini AI đã lên xong Lịch đăng bài 7 ngày mới!');
+                } else {
+                    throw new Error('Invalid calendar');
+                }
+            } catch (err) {
+                fillDefault7DayCalendar();
+                setAiLoading(false, '📅 Lịch mẫu chuẩn 7 ngày');
+                showToast('Đã nạp Lịch đăng bài 7 ngày chuẩn IC Dalat!', 'info');
+            }
+        }
+
+        function render7DayCalendarList() {
+            const box = document.getElementById('calendar-7day-list');
+            if (!box) return;
+            box.innerHTML = currentCalendar.map((item, idx) => `
+                <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-white hover:border-indigo-300 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="space-y-1 min-w-0">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                            <span class="px-2 py-0.5 rounded-lg bg-indigo-600 text-white text-[10px] font-black">${escapeHTML(item.day)}</span>
+                            <span class="px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800 text-[10px] font-bold">${escapeHTML(item.channel)}</span>
+                            <span class="text-xs font-extrabold text-slate-900">${escapeHTML(item.angle)}</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed">${escapeHTML(item.idea)}</p>
+                    </div>
+                    <button type="button" onclick="writePostForCalendarDay(${idx})" class="px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-600 text-indigo-700 hover:text-white border border-indigo-200 text-xs font-extrabold shrink-0 transition-all">
+                        <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>AI Viết bài này
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function writePostForCalendarDay(idx) {
+            const item = currentCalendar[idx];
+            if (!item) return;
+            switchOutTab('facebook');
+            handleAiGenerateCampaign(null, `Bài cho ${item.day} (${item.channel}) — Góc đánh: ${item.angle}. Ý tưởng cụ thể: ${item.idea}`);
+        }
+
+        // =========================================================================
+        // 7. CHUYỂN TAB, XEM TRƯỚC FACEBOOK & KHO LƯU BÀI (LOCALSTORAGE)
+        // =========================================================================
+        function switchOutTab(tab) {
+            activeOutTab = tab;
+            document.querySelectorAll('.mtab-btn').forEach(btn => {
+                const active = btn.dataset.mtab === tab;
+                btn.className = active
+                    ? 'mtab-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white shadow-sm transition-all'
+                    : 'mtab-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-300 hover:text-white transition-all';
+            });
+            ['facebook', 'tiktok', 'zalo', 'ads', 'calendar'].forEach(k => {
+                const el = document.getElementById(`mpanel-${k}`);
+                if (el) el.classList.toggle('hidden', k !== tab);
+            });
+        }
+
+        function toggleFbPreview() {
+            fbPreviewVisible = !fbPreviewVisible;
+            const box = document.getElementById('fb-mock-preview');
+            if (box) box.classList.toggle('hidden', !fbPreviewVisible);
+            renderFbMockCard();
+        }
+
+        function renderFbMockCard() {
+            const body = document.getElementById('fb-mock-body');
+            const title = document.getElementById('fb-mock-banner-title');
+            if (body) body.textContent = document.getElementById('out-facebook')?.value || '';
+            if (title) title.textContent = (MKT_PROGRAMS[activeProgramId]?.label || 'IC Dalat') + ' — Đăng ký Test AI Miễn phí!';
+        }
+
+        function getSavedVault() {
+            try {
+                const raw = localStorage.getItem(VAULT_STORAGE_KEY);
+                return raw ? JSON.parse(raw) : [];
+            } catch (err) {
+                return [];
+            }
+        }
+
+        function updateVaultBadge() {
+            const el = document.getElementById('vault-count-badge');
+            if (el) el.textContent = getSavedVault().length;
+        }
+
+        function saveCurrentCampaignToVault() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const item = {
+                id: 'mkt_' + Date.now(),
+                createdAt: new Date().toLocaleString('vi-VN'),
+                programId: activeProgramId,
+                programLabel: prog.label,
+                offer: document.getElementById('mkt-offer').value.trim(),
+                facebook: document.getElementById('out-facebook').value,
+                tiktok: document.getElementById('out-tiktok').value,
+                zalo: document.getElementById('out-zalo').value,
+                ads: document.getElementById('out-ads').value,
+                visual: document.getElementById('out-visual-idea').textContent
+            };
+            const list = getSavedVault();
+            list.unshift(item);
+            localStorage.setItem(VAULT_STORAGE_KEY, JSON.stringify(list.slice(0, 30)));
+            updateVaultBadge();
+            showToast(`Đã lưu bộ bài "${prog.label}" vào Kho Marketing!`);
+        }
+
+        function openSavedVaultModal() {
+            const list = getSavedVault();
+            const box = document.getElementById('vault-list-body');
+            if (!list.length) {
+                box.innerHTML = `<p class="text-center text-xs text-slate-400 py-8">Kho bài đang trống. Hãy bấm nút <strong>Lưu bộ bài</strong> trên thanh công cụ sau khi AI viết bài ưng ý!</p>`;
+            } else {
+                box.innerHTML = list.map((it, i) => `
+                    <div class="p-3.5 rounded-2xl border border-slate-200 bg-slate-50 flex items-center justify-between gap-3">
+                        <div class="min-w-0">
+                            <p class="font-bold text-slate-900 text-xs sm:text-sm truncate">${escapeHTML(it.programLabel)} • ${escapeHTML(it.offer)}</p>
+                            <p class="text-[11px] text-slate-500 mt-0.5">Lưu lúc: ${escapeHTML(it.createdAt)}</p>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <button type="button" onclick="loadCampaignFromVault(${i})" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Mở lại</button>
+                            <button type="button" onclick="deleteVaultItem(${i})" class="p-1.5 rounded-lg text-rose-500 hover:bg-rose-50"><i class="fa-regular fa-trash-can"></i></button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+            openModal('modal-vault');
+        }
+
+        function loadCampaignFromVault(index) {
+            const it = getSavedVault()[index];
+            if (!it) return;
+            activeProgramId = it.programId || 'kids';
+            renderProgramGrid();
+            document.getElementById('mkt-offer').value = it.offer || '';
+            document.getElementById('out-facebook').value = it.facebook || '';
+            document.getElementById('out-tiktok').value = it.tiktok || '';
+            document.getElementById('out-zalo').value = it.zalo || '';
+            document.getElementById('out-ads').value = it.ads || '';
+            document.getElementById('out-visual-idea').textContent = it.visual || '';
+            renderFbMockCard();
+            closeModal('modal-vault');
+            showToast('Đã mở lại bộ bài từ Kho Marketing!');
+        }
+
+        function deleteVaultItem(index) {
+            const list = getSavedVault();
+            list.splice(index, 1);
+            localStorage.setItem(VAULT_STORAGE_KEY, JSON.stringify(list));
+            updateVaultBadge();
+            openSavedVaultModal();
+        }
+
+        // =========================================================================
+        // 8. XUẤT TRANG QUẢNG CÁO CHIẾN DỊCH (MINI LANDING PAGE NỐI THẲNG SUPABASE CRM)
+        // =========================================================================
+        function openLandingExportModal() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const offer = document.getElementById('mkt-offer').value.trim() || prog.defaultOffer;
+            document.getElementById('lp-preview-title').textContent = `Chiến dịch ${prog.label} — Anh ngữ IC Dalat (Since 2013)`;
+            document.getElementById('lp-preview-offer').textContent = `🎁 ${offer}`;
+            openModal('modal-landing-export');
+        }
+
+        function downloadCampaignLandingHtml() {
+            const prog = MKT_PROGRAMS[activeProgramId] || MKT_PROGRAMS.kids;
+            const offer = document.getElementById('mkt-offer').value.trim() || prog.defaultOffer;
+            const usps = getSelectedUsps();
+
+            const htmlDoc = `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHTML(prog.label)} — Anh ngữ IC Dalat (Since 2013)</title>
+<script src="https://cdn.tailwindcss.com"><\/script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"><\/script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+<div class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900">
+  <div class="max-w-4xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden grid grid-cols-1 md:grid-cols-12">
+    <div class="md:col-span-7 p-7 sm:p-9 bg-gradient-to-br from-indigo-600 to-violet-700 text-white flex flex-col justify-between space-y-6">
+      <div class="space-y-4">
+        <span class="inline-block px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-black">IC DALAT (SINCE 2013) • ƯU ĐÃI CÓ HẠN</span>
+        <h1 class="text-2xl sm:text-3xl font-black leading-tight">${escapeHTML(prog.label)} — Tự Tin Giao Tiếp &amp; Bứt Phá Điểm Số!</h1>
+        <p class="text-sm text-indigo-100 font-semibold">🎁 ${escapeHTML(offer)}</p>
+        <ul class="space-y-2 text-xs sm:text-sm text-white/95 pt-2">
+          ${usps.map(u => `<li>✅ ${escapeHTML(u)}</li>`).join('')}
+          <li>✅ Cam kết thời lượng học viên nói &gt;60% buổi học</li>
+        </ul>
+      </div>
+      <div class="text-xs text-indigo-200 border-t border-white/20 pt-4 space-y-1">
+        <p>🏫 CN D'ran: 8A Lê Văn Sỹ • 0263 3628 629</p>
+        <p>🏫 CN Thạnh Mỹ: 11 Chu Văn An • 0263 3628 789</p>
+        <p>🌐 Học Online toàn quốc: icdalat.edu.vn</p>
+      </div>
+    </div>
+    <div class="md:col-span-5 p-7 sm:p-8 flex flex-col justify-center">
+      <h2 class="text-lg font-black text-slate-900">Đăng ký nhận suất ưu đãi ngay</h2>
+      <p class="text-xs text-slate-500 mt-1 mb-5">Cô tư vấn IC Dalat sẽ liên hệ qua Zalo trong 15 phút!</p>
+      <form id="lp-form" class="space-y-3.5">
+        <input id="lp-name" required placeholder="Họ tên Học viên / Phụ huynh *" class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl">
+        <input id="lp-phone" type="tel" required placeholder="Số điện thoại / Zalo *" class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl">
+        <input id="lp-age" placeholder="Năm sinh / Lớp hiện tại" class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl">
+        <button id="lp-btn" type="submit" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-md">GIỮ SUẤT ƯU ĐÃI NGAY</button>
+        <p id="lp-msg" class="hidden text-xs font-bold text-center p-2.5 rounded-xl"></p>
+      </form>
+    </div>
+  </div>
+</div>
+<script>
+const sb = window.supabase.createClient('https://hoshkrvrebczvedmpxgz.supabase.co', 'sb_publishable_K5h5BdrUOMB1wv2Wz23Yfw_pfG-wDAY');
+document.getElementById('lp-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('lp-btn');
+  const msg = document.getElementById('lp-msg');
+  btn.disabled = true; btn.textContent = 'Đang gửi đăng ký...';
+  const { error } = await sb.rpc('ic_submit_placement_lead', {
+    p_name: document.getElementById('lp-name').value.trim(),
+    p_phone: document.getElementById('lp-phone').value.trim(),
+    p_birth_year: document.getElementById('lp-age').value.trim(),
+    p_program: ${JSON.stringify(prog.label)},
+    p_branch_id: null, p_score: 0, p_total: 5,
+    p_level: 'Đăng ký từ Landing Page Chiến dịch',
+    p_recommended_pair: ${JSON.stringify(offer)}
+  });
+  msg.classList.remove('hidden');
+  if (error) {
+    msg.className = 'text-xs font-bold text-center p-2.5 rounded-xl bg-rose-50 text-rose-700';
+    msg.textContent = 'Có lỗi kết nối, vui lòng gọi hotline 0263 3628 629!';
+    btn.disabled = false; btn.textContent = 'GIỮ SUẤT ƯU ĐÃI NGAY';
+  } else {
+    msg.className = 'text-xs font-bold text-center p-2.5 rounded-xl bg-emerald-50 text-emerald-700';
+    msg.textContent = '🎉 Đăng ký thành công! IC Dalat sẽ liên hệ Zalo của bạn ngay!';
+    btn.textContent = 'ĐÃ GIỮ SUẤT THÀNH CÔNG ✓';
+  }
+});
+<\/script>
+</body>
+</html>`;
+
+            const blob = new Blob([htmlDoc], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Landing-IC-Dalat-${prog.utmParam}.html`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+            closeModal('modal-landing-export');
+            showToast('Đã xuất file Trang Quảng cáo (.html) nối thẳng Supabase CRM!');
+        }
+
+        // Khởi chạy mặc định
+        window.addEventListener('DOMContentLoaded', () => {
+            updateVaultBadge();
+            switchOutTab('facebook');
+            selectMktProgram('kids');
+        });
+    </script>
+</body>
+</html>
